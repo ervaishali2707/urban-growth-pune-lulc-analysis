@@ -1,0 +1,14 @@
+Design: balanced | Year: 2025 | n = 7281
+Overall accuracy = 0.8647  Kappa = 0.8178
+
+                     precision    recall  f1-score   support
+
+      Built-up area     0.8271    0.9805    0.8973      2000
+Vegetation / Forest     0.7887    0.9670    0.8688      2000
+  Agricultural land     0.9613    0.6090    0.7456      2000
+       Water bodies     0.9975    0.9563    0.9764      1235
+        Barren land     0.2857    0.0435    0.0755        46
+
+           accuracy                         0.8647      7281
+          macro avg     0.7721    0.7113    0.7127      7281
+       weighted avg     0.8789    0.8647    0.8560      7281

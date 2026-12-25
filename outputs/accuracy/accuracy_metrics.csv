@@ -1,0 +1,37 @@
+design,year,scope,class_id,class_name,n_reference,precision_users_accuracy,recall_producers_accuracy,f1_score,overall_accuracy,kappa,macro_f1,weighted_f1
+proportional,2016,class,0,Built-up area,13605,0.9762,0.9569,0.9664,,,,
+proportional,2016,class,1,Vegetation / Forest,14401,0.9592,0.9787,0.9689,,,,
+proportional,2016,class,2,Agricultural land,1284,0.6831,0.6682,0.6756,,,,
+proportional,2016,class,3,Water bodies,686,0.997,0.9738,0.9853,,,,
+proportional,2016,class,4,Barren land,24,0.0222,0.0417,0.029,,,,
+proportional,2016,overall,,OVERALL,30000,,,,0.9546,0.9191,0.725,0.9548
+proportional,2025,class,0,Built-up area,13605,0.9643,0.9792,0.9717,,,,
+proportional,2025,class,1,Vegetation / Forest,14401,0.9714,0.9726,0.972,,,,
+proportional,2025,class,2,Agricultural land,1284,0.7369,0.6129,0.6692,,,,
+proportional,2025,class,3,Water bodies,686,0.9835,0.9563,0.9697,,,,
+proportional,2025,class,4,Barren land,24,0.0645,0.0833,0.0727,,,,
+proportional,2025,overall,,OVERALL,30000,,,,0.9591,0.9268,0.7311,0.9581
+proportional,all,class,0,Built-up area,27210,0.9701,0.968,0.9691,,,,
+proportional,all,class,1,Vegetation / Forest,28802,0.9652,0.9756,0.9704,,,,
+proportional,all,class,2,Agricultural land,2568,0.7078,0.6406,0.6725,,,,
+proportional,all,class,3,Water bodies,1372,0.9903,0.965,0.9775,,,,
+proportional,all,class,4,Barren land,48,0.0395,0.0625,0.0484,,,,
+proportional,all,overall,,OVERALL,60000,,,,0.9569,0.9229,0.7276,0.9565
+balanced,2016,class,0,Built-up area,2000,0.8634,0.9575,0.908,,,,
+balanced,2016,class,1,Vegetation / Forest,2000,0.7978,0.9805,0.8798,,,,
+balanced,2016,class,2,Agricultural land,2000,0.9526,0.663,0.7818,,,,
+balanced,2016,class,3,Water bodies,1235,1.0,0.9757,0.9877,,,,
+balanced,2016,class,4,Barren land,46,0.25,0.0435,0.0741,,,,
+balanced,2016,overall,,OVERALL,7281,,,,0.8802,0.8388,0.7263,0.8738
+balanced,2025,class,0,Built-up area,2000,0.8271,0.9805,0.8973,,,,
+balanced,2025,class,1,Vegetation / Forest,2000,0.7887,0.967,0.8688,,,,
+balanced,2025,class,2,Agricultural land,2000,0.9613,0.609,0.7456,,,,
+balanced,2025,class,3,Water bodies,1235,0.9975,0.9563,0.9764,,,,
+balanced,2025,class,4,Barren land,46,0.2857,0.0435,0.0755,,,,
+balanced,2025,overall,,OVERALL,7281,,,,0.8647,0.8178,0.7127,0.856
+balanced,all,class,0,Built-up area,4000,0.8446,0.969,0.9025,,,,
+balanced,all,class,1,Vegetation / Forest,4000,0.7933,0.9738,0.8743,,,,
+balanced,all,class,2,Agricultural land,4000,0.9568,0.636,0.7641,,,,
+balanced,all,class,3,Water bodies,2470,0.9987,0.966,0.9821,,,,
+balanced,all,class,4,Barren land,92,0.2667,0.0435,0.0748,,,,
+balanced,all,overall,,OVERALL,14562,,,,0.8725,0.8283,0.7196,0.865

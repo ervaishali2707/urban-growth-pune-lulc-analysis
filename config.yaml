@@ -1,0 +1,115 @@
+# ---------------------------------------------------------------------------
+# LULC Change Detection & Urban Growth - Pune Municipal Corporation (PMC), Maharashtra, India
+# All pipeline settings live here. Edit and re-run `python run_pipeline.py`.
+# ---------------------------------------------------------------------------
+
+project:
+  title: "Land Use / Land Cover (LULC) Change Detection and Urban Growth Analysis Using Satellite Imagery"
+  slug: "pune"                       # used in output file names (pune_2016.tif, ...)
+  city: "Pune"
+  state: "Maharashtra"
+  country: "India"
+  study_area: "Pune Municipal Corporation (PMC) limits"
+  study_area_short: "Pune (PMC)"
+
+# ONE fixed study-area polygon, used unchanged for BOTH years.
+# Study area = Pune Municipal Corporation (PMC) as delimited for the 2022 municipal election (58 wards, includes
+# the 11 villages merged in 2017 and the 23 villages merged in 2021; ~507 km2 as digitised, ~519 km2 after the
+# enclaved cantonment areas are filled in).  It is NOT the Pune Metropolitan Region (PMRDA, ~7,000 km2) and it does
+# NOT include Pimpri-Chinchwad (PCMC), Hinjewadi or the other peri-urban areas outside the PMC limits.
+boundary:
+  type: "geojson_url"
+  url: "https://raw.githubusercontent.com/datameet/Municipal_Spatial_Data/master/Pune/pune-electoral-wards_2022.geojson"
+  fill_holes: true                   # fill interior enclaves (Pune/Khadki cantonments) -> one continuous city extent
+  source: "DataMeet Municipal_Spatial_Data, pune-electoral-wards_2022.geojson (58 PMC electoral wards digitised from the official PMC ward maps); wards dissolved into one polygon"
+  license: "CC BY-SA 2.5 India"
+
+# Both epochs use the SAME calendar season (January-March, dry / clear-sky winter-spring season) so that crop
+# phenology and illumination are comparable.  The label year is the calendar year of the imagery.
+periods:
+  2016:
+    start: "2016-01-01"
+    end: "2016-03-31"
+  2025:
+    start: "2025-01-01"
+    end: "2025-03-31"
+
+satellite:
+  # "landsat": Landsat 8 / 9 OLI Collection 2 Level-2 surface reflectance (30 m), Microsoft Planetary Computer
+  #            (free, anonymous access token - no account needed).  Sentinel-2 L2A is NOT available over Pune for 2016
+  #            (the archive starts in 2017), so Landsat is the only sensor with comparable data for both years.
+  # "stac"   : Sentinel-2 L2A COGs from the Earth Search STAC API (use for periods >= 2017)
+  # "gee"    : Google Earth Engine (needs `earthengine authenticate`)
+  backend: "landsat"
+  landsat_stac_url: "https://planetarycomputer.microsoft.com/api/stac/v1"
+  landsat_sas_url: "https://planetarycomputer.microsoft.com/api/sas/v1/token/landsateuwest/landsat-c2"
+  landsat_collection: "landsat-c2-l2"
+  landsat_platforms: ["landsat-8", "landsat-9"]   # OLI sensors only (Landsat 7 ETM+ has SLC-off striping)
+  landsat_category: "T1"                          # Tier-1 (best geometric / radiometric quality)
+  # --- Sentinel-2 / Earth Engine settings (only used when backend is "stac" or "gee") ---
+  stac_url: "https://earth-search.aws.element84.com/v1"
+  stac_collection: "sentinel-2-l2a"
+  gee_collection: "COPERNICUS/S2_SR_HARMONIZED"
+  gee_project: null            # your Google Cloud project id registered for Earth Engine
+  max_scenes_per_tile: null    # (stac backend) clearest N scenes per MGRS tile; null = all
+  # --- common ---
+  max_scene_cloud_cover: 30    # % (scene level, from metadata); remaining clouds are masked pixel-wise
+  min_aoi_overlap_pct: 50.0    # skip scenes that cover < 50 % of the study area
+  resolution: 30               # metres - Landsat native resolution; common analysis grid for both years
+  target_crs: "EPSG:32643"     # UTM zone 43N (Pune, 73.9 E, lies inside zone 43)
+  grid_anchor_m: [15, 15]      # pixel-corner lattice of Landsat scenes in UTM 43N (x, y modulo resolution)
+  # Sentinel-2 Scene Classification Layer (SCL) classes treated as invalid (backend "stac" only)
+  scl_invalid_classes: [0, 1, 3, 8, 9, 10, 11]
+  # Landsat QA_PIXEL bits treated as invalid: 0 fill, 1 dilated cloud, 2 cirrus, 3 cloud, 4 cloud shadow, 5 snow/ice
+  landsat_qa_invalid_bits: [0, 1, 2, 3, 4, 5]
+  cloud_mask_dilation_px: 1    # grow the cloud/shadow mask by n pixels (30 m each)
+  download_workers: 4
+
+reference:
+  # Training / validation labels: a pixel is used only when ALL of the following agree on the same class, so that
+  # the label is valid for BOTH 2016 and 2025 (land that was converted in between - e.g. new built-up - is excluded
+  # instead of being labelled with the wrong class in one of the two years):
+  #   ESA WorldCover 2020 (v100), ESA WorldCover 2021 (v200),
+  #   Esri / Impact Observatory 10 m Annual LULC 2017 and 2023 (nearest annual products around 2016 and 2025).
+  worldcover_2021_url: "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_{tile}_Map.tif"
+  worldcover_2020_url: "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v100/2020/map/ESA_WorldCover_10m_2020_v100_{tile}_Map.tif"
+  interior_filter: false      # 3x3 neighbourhood test (off at 30 m: 3x3 10 m purity of every layer is already required)
+  esri_consensus: true
+  esri_years: [2017, 2023]
+  esri_stac_url: "https://planetarycomputer.microsoft.com/api/stac/v1"
+  esri_collection: "io-lulc-annual-v02"
+  esri_sas_url: "https://planetarycomputer.microsoft.com/api/sas/v1/token/ai4edataeuwest/io-lulc"
+  # classes that may fall back to the WorldCover-only label if the four-way consensus leaves too few pixels
+  min_consensus_px: 3000
+  relax_classes: [1, 3, 4]
+
+classification:
+  random_seed: 42
+  block_size_m: 2000            # spatial blocks used to separate train / validation
+  validation_block_fraction: 0.30
+  train_samples_per_class: 6000 # per class, per year-composite
+  validation_samples: 30000     # proportional random sample from validation blocks
+  min_class_samples: 300
+  # Training samples are class-balanced; re-weight the posterior by (real prevalence / training prevalence)
+  # so rare classes are not over-predicted. Applied identically to both years.
+  prior_correction: true
+  prior_alpha: "auto"            # strength 0..1; "auto" = chosen by spatial cross-validation on the training blocks
+  rf:
+    n_estimators: 300
+    max_depth: null
+    min_samples_leaf: 3
+    max_features: "sqrt"
+    class_weight: "balanced_subsample"
+    n_jobs: -1
+  predict_chunk_rows: 256
+  min_mapping_unit_px: 0         # 0 = no sieve filtering of the classified maps
+
+change:
+  # Pixels classified as the same class in both years are "unchanged".
+  min_transition_report_ha: 0
+
+# Optional title-page fields of the PDF report (left out when null)
+report:
+  author: null
+  institution: null
+  guide: null

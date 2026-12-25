@@ -1,0 +1,18 @@
+metric,value
+builtup_start_ha,21429.279207005427
+builtup_end_ha,25142.660694371305
+builtup_net_ha,3713.3814873658775
+builtup_growth_pct,17.328541251877194
+builtup_share_start_pct,41.251626681871855
+builtup_share_end_pct,48.3999318285104
+new_builtup_ha,6808.188092824816
+lost_builtup_ha,3094.8066054589353
+stable_builtup_ha,18334.472601546495
+new built-up from Vegetation / Forest,3659.7969166244657
+new built-up from Agricultural land,2957.412344491421
+new built-up from Water bodies,44.840532219732765
+new built-up from Barren land,146.1382994891951
+built-up lost to Vegetation / Forest,1358.4539478570744
+built-up lost to Agricultural land,1635.5064896377253
+built-up lost to Water bodies,43.30947556934729
+built-up lost to Barren land,57.53669239478917

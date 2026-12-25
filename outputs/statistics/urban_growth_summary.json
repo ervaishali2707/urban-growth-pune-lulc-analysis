@@ -1,0 +1,61 @@
+{
+  "builtup_start_ha": 21429.279207005427,
+  "builtup_end_ha": 25142.660694371305,
+  "builtup_net_ha": 3713.3814873658775,
+  "builtup_growth_pct": 17.328541251877194,
+  "builtup_share_start_pct": 41.251626681871855,
+  "builtup_share_end_pct": 48.3999318285104,
+  "new_builtup_ha": 6808.188092824816,
+  "lost_builtup_ha": 3094.8066054589353,
+  "stable_builtup_ha": 18334.472601546495,
+  "new_builtup_from_ha": {
+    "Vegetation / Forest": 3659.7969166244657,
+    "Agricultural land": 2957.412344491421,
+    "Water bodies": 44.840532219732765,
+    "Barren land": 146.1382994891951
+  },
+  "lost_builtup_to_ha": {
+    "Vegetation / Forest": 1358.4539478570744,
+    "Agricultural land": 1635.5064896377253,
+    "Water bodies": 43.30947556934729,
+    "Barren land": 57.53669239478917
+  },
+  "rings_from_centroid": [
+    {
+      "from_km": 0,
+      "to_km": 4,
+      "area_ha": 5030.022539300131,
+      "builtup_start_ha": 3345.451686119481,
+      "builtup_end_ha": 3180.315705075701,
+      "new_builtup_ha": 325.22607979157306,
+      "lost_builtup_ha": 490.36206083535325
+    },
+    {
+      "from_km": 4,
+      "to_km": 8,
+      "area_ha": 13888.844041068758,
+      "builtup_start_ha": 7982.914926410955,
+      "builtup_end_ha": 8661.188849748718,
+      "new_builtup_ha": 1620.5533628638095,
+      "lost_builtup_ha": 942.279439526046
+    },
+    {
+      "from_km": 8,
+      "to_km": 12,
+      "area_ha": 21273.44553645005,
+      "builtup_start_ha": 7394.347401392878,
+      "builtup_end_ha": 9184.815936941657,
+      "new_builtup_ha": 3005.663169875815,
+      "lost_builtup_ha": 1215.194634327031
+    },
+    {
+      "from_km": 12,
+      "to_km": null,
+      "area_ha": 11755.407114390406,
+      "builtup_start_ha": 2706.565193082115,
+      "builtup_end_ha": 4116.340202605228,
+      "new_builtup_ha": 1856.745480293618,
+      "lost_builtup_ha": 446.9704707705056
+    }
+  ]
+}

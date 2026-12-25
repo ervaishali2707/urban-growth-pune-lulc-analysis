@@ -1,0 +1,21 @@
+{
+  "state": "completed",
+  "message": "Pipeline completed",
+  "pct": 100.0,
+  "started": "2026-12-23T00:50:32",
+  "updated": "2026-12-23T00:51:35",
+  "stages": [
+    {
+      "key": "figures",
+      "title": "Maps, charts & web overlays",
+      "status": "done",
+      "seconds": 44.7
+    },
+    {
+      "key": "report",
+      "title": "PDF report",
+      "status": "done",
+      "seconds": 18.2
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "n_train_rows": 42628,
+  "n_val_rows": 74562,
+  "train_per_class": {
+    "0": 6000,
+    "1": 6000,
+    "2": 6000,
+    "3": 2830,
+    "4": 484
+  },
+  "val_proportional_per_class": {
+    "0": 13605,
+    "1": 14401,
+    "2": 1284,
+    "3": 686,
+    "4": 24
+  },
+  "val_balanced_per_class": {
+    "0": 2000,
+    "1": 2000,
+    "2": 2000,
+    "3": 1235,
+    "4": 46
+  },
+  "block_size_m": 2000,
+  "n_blocks": 224,
+  "n_validation_blocks": 68,
+  "oob_accuracy": 0.9099183635169372,
+  "cv_spatial_oa_mean": 0.8909660553044239,
+  "cv_spatial_oa_std": 0.018025371660152875,
+  "cv_spatial_macro_f1_mean": 0.8091340123590873,
+  "rf_params": {
+    "n_estimators": 300,
+    "max_depth": null,
+    "min_samples_leaf": 3,
+    "max_features": "sqrt",
+    "class_weight": "balanced_subsample",
+    "n_jobs": -1
+  },
+  "features": [
+    "BLUE",
+    "GREEN",
+    "RED",
+    "NIR",
+    "SWIR1",
+    "SWIR2",
+    "NDVI",
+    "NDWI",
+    "NDBI"
+  ],
+  "prior_correction": true,
+  "prior_weights": {
+    "0": 1.5826183352942276,
+    "1": 1.6915029544138793,
+    "2": 0.18676170093562663,
+    "3": 0.17152411464292028,
+    "4": 0.13076200764077345
+  },
+  "prior_alpha": 0.6,
+  "prior_alpha_grid": [
+    {
+      "alpha": 0.0,
+      "cv_weighted_overall_accuracy": 0.9102939899607744,
+      "cv_weighted_macro_f1": 0.720455872632163
+    },
+    {
+      "alpha": 0.1,
+      "cv_weighted_overall_accuracy": 0.9201449151952152,
+      "cv_weighted_macro_f1": 0.7290657200887467
+    },
+    {
+      "alpha": 0.2,
+      "cv_weighted_overall_accuracy": 0.9283086047252442,
+      "cv_weighted_macro_f1": 0.7387776677014739
+    },
+    {
+      "alpha": 0.3,
+      "cv_weighted_overall_accuracy": 0.9343805625251905,
+      "cv_weighted_macro_f1": 0.7432885546587584
+    },
+    {
+      "alpha": 0.4,
+      "cv_weighted_overall_accuracy": 0.9396513937961509,
+      "cv_weighted_macro_f1": 0.7479512940054763
+    },
+    {
+      "alpha": 0.5,
+      "cv_weighted_overall_accuracy": 0.9429907265679822,
+      "cv_weighted_macro_f1": 0.7483278304666408
+    },
+    {
+      "alpha": 0.6,
+      "cv_weighted_overall_accuracy": 0.9455539166476702,
+      "cv_weighted_macro_f1": 0.7503132674222137
+    },
+    {
+      "alpha": 0.7,
+      "cv_weighted_overall_accuracy": 0.9476120594736083,
+      "cv_weighted_macro_f1": 0.745437440613669
+    },
+    {
+      "alpha": 0.8,
+      "cv_weighted_overall_accuracy": 0.9489837860834198,
+      "cv_weighted_macro_f1": 0.7428349646231271
+    },
+    {
+      "alpha": 0.9,
+      "cv_weighted_overall_accuracy": 0.9494054227089477,
+      "cv_weighted_macro_f1": 0.7345672407264139
+    },
+    {
+      "alpha": 1.0,
+      "cv_weighted_overall_accuracy": 0.9487192207161249,
+      "cv_weighted_macro_f1": 0.7231769125970827
+    }
+  ],
+  "pi_real": {
+    "0": 0.44551515491063926,
+    "1": 0.4761667320298056,
+    "2": 0.052574373914505014,
+    "3": 0.022774385119614545,
+    "4": 0.0029693540254355985
+  },
+  "feature_importance": {
+    "NDWI": 0.18916473239148907,
+    "NDVI": 0.1547649565882656,
+    "NDBI": 0.13270520873062874,
+    "SWIR2": 0.11754892922295089,
+    "SWIR1": 0.1126052687604219,
+    "NIR": 0.08628419541822348,
+    "RED": 0.07234544106139829,
+    "BLUE": 0.06831820661278991,
+    "GREEN": 0.06626306121383209
+  },
+  "eligible_reference_pixels": 178490
+}

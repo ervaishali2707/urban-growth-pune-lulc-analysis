@@ -1,0 +1,526 @@
+{
+  "run_started": "2026-12-23T00:46:56",
+  "boundary": {
+    "area_km2_utm": 519.227648417315,
+    "bounds_wgs84": [
+      73.73193,
+      18.38539,
+      74.01838,
+      18.62185
+    ],
+    "centroid_lon": 73.87303658411581,
+    "centroid_lat": 18.502963535584342,
+    "source": "DataMeet Municipal_Spatial_Data, pune-electoral-wards_2022.geojson (58 PMC electoral wards digitised from the official PMC ward maps); wards dissolved into one polygon",
+    "holes_filled": 4,
+    "holes_filled_km2": 12.322,
+    "license": "CC BY-SA 2.5 India",
+    "pixels_in_district": 576938,
+    "grid": {
+      "epsg": 32643,
+      "res_m": 30.0,
+      "width": 1012,
+      "height": 873,
+      "bounds_utm": [
+        366105.0,
+        2033205.0,
+        396465.0,
+        2059395.0
+      ]
+    }
+  },
+  "updated": "2026-12-23T00:51:35",
+  "acquisition": {
+    "2016": {
+      "backend": "landsat",
+      "collection": "landsat-c2-l2",
+      "source": "Microsoft Planetary Computer (USGS Landsat Collection 2 Level-2)",
+      "product": "Landsat Collection 2 Level-2 (LaSRC surface reflectance)",
+      "window": {
+        "start": "2016-01-01",
+        "end": "2016-03-31"
+      },
+      "n_scenes_found": 6,
+      "n_scenes_used": 6,
+      "first_scene": "2016-01-05T05:27:53.880928Z",
+      "last_scene": "2016-03-25T05:27:33.156505Z",
+      "tiles": [
+        "147/047"
+      ],
+      "baselines": [
+        "L2SP"
+      ],
+      "platforms": {
+        "landsat-8": 6
+      },
+      "mean_scene_cloud_pct": 6.191666666666666,
+      "radiometry_checks_passed": 6
+    },
+    "2025": {
+      "backend": "landsat",
+      "collection": "landsat-c2-l2",
+      "source": "Microsoft Planetary Computer (USGS Landsat Collection 2 Level-2)",
+      "product": "Landsat Collection 2 Level-2 (LaSRC surface reflectance)",
+      "window": {
+        "start": "2025-01-01",
+        "end": "2025-03-31"
+      },
+      "n_scenes_found": 11,
+      "n_scenes_used": 11,
+      "first_scene": "2025-01-05T05:27:54.921927Z",
+      "last_scene": "2025-03-26T05:27:41.887185Z",
+      "tiles": [
+        "147/047"
+      ],
+      "baselines": [
+        "L2SP"
+      ],
+      "platforms": {
+        "landsat-9": 6,
+        "landsat-8": 5
+      },
+      "mean_scene_cloud_pct": 4.323636363636363,
+      "radiometry_checks_passed": 11
+    },
+    "backend_used": "landsat"
+  },
+  "run_finished": "2026-12-23T00:51:35",
+  "total_seconds": 62.9,
+  "composite": {
+    "2016": {
+      "year": 2016,
+      "n_scenes": 6,
+      "pixels_in_district": 576938,
+      "pixels_without_valid_obs": 0,
+      "pct_without_valid_obs": 0.0,
+      "obs_median": 6.0,
+      "obs_min": 1,
+      "obs_max": 6,
+      "obs_mean": 5.5193972315916096
+    },
+    "2025": {
+      "year": 2025,
+      "n_scenes": 11,
+      "pixels_in_district": 576938,
+      "pixels_without_valid_obs": 0,
+      "pct_without_valid_obs": 0.0,
+      "obs_median": 10.0,
+      "obs_min": 4,
+      "obs_max": 11,
+      "obs_mean": 9.78132138982005
+    }
+  },
+  "preprocessing": {
+    "2016": {
+      "year": 2016,
+      "valid_pixels": 576938,
+      "NDVI": {
+        "mean": 0.28414130486937134,
+        "std": 0.1188613441820335,
+        "min": -0.2361808866262436,
+        "max": 0.8522523045539856
+      },
+      "NDWI": {
+        "mean": -0.3534232330659624,
+        "std": 0.10460182390199305,
+        "min": -0.769285261631012,
+        "max": 0.34224048256874084
+      },
+      "NDBI": {
+        "mean": 0.0022784471005827703,
+        "std": 0.09342950363583784,
+        "min": -0.6661112904548645,
+        "max": 0.2805391550064087
+      }
+    },
+    "2025": {
+      "year": 2025,
+      "valid_pixels": 576938,
+      "NDVI": {
+        "mean": 0.27146764333998374,
+        "std": 0.11464768256355903,
+        "min": -0.3015266954898834,
+        "max": 0.8250741362571716
+      },
+      "NDWI": {
+        "mean": -0.3333188468032424,
+        "std": 0.10239740386828937,
+        "min": -0.760098934173584,
+        "max": 0.4010152220726013
+      },
+      "NDBI": {
+        "mean": 0.01070219212557521,
+        "std": 0.08916541347508662,
+        "min": -0.5171242952346802,
+        "max": 0.43744292855262756
+      }
+    }
+  },
+  "reference": {
+    "tile": "N18E072",
+    "district_pixels": 576938,
+    "study_area_pixels": 576938,
+    "layers": [
+      "WorldCover 2020 (v100)",
+      "WorldCover 2021 (v200)",
+      "Esri LULC 2017",
+      "Esri LULC 2023"
+    ],
+    "agreement_2020_vs_2021_pct": 93.0460699327944,
+    "consensus_relaxed_classes": {
+      "4": "pure pixels"
+    },
+    "classes": {
+      "0": {
+        "wc2021_pure_px": 134003,
+        "wc2020_pure_px": 87342,
+        "wc_stable_px": 80830,
+        "consensus_px": 79520,
+        "stable_px": 79520,
+        "interior_px": 79520,
+        "esri_lulc_2017_pure_px": 305145,
+        "esri_lulc_2023_pure_px": 363171
+      },
+      "1": {
+        "wc2021_pure_px": 201876,
+        "wc2020_pure_px": 139912,
+        "wc_stable_px": 130259,
+        "consensus_px": 84991,
+        "stable_px": 84991,
+        "interior_px": 84991,
+        "esri_lulc_2017_pure_px": 135998,
+        "esri_lulc_2023_pure_px": 137448
+      },
+      "2": {
+        "wc2021_pure_px": 35305,
+        "wc2020_pure_px": 49525,
+        "wc_stable_px": 21492,
+        "consensus_px": 9384,
+        "stable_px": 9384,
+        "interior_px": 9384,
+        "esri_lulc_2017_pure_px": 89562,
+        "esri_lulc_2023_pure_px": 39361
+      },
+      "3": {
+        "wc2021_pure_px": 4401,
+        "wc2020_pure_px": 5571,
+        "wc_stable_px": 4243,
+        "consensus_px": 4065,
+        "stable_px": 4065,
+        "interior_px": 4065,
+        "esri_lulc_2017_pure_px": 7606,
+        "esri_lulc_2023_pure_px": 6484
+      },
+      "4": {
+        "wc2021_pure_px": 2943,
+        "wc2020_pure_px": 17789,
+        "wc_stable_px": 2002,
+        "consensus_px": 0,
+        "stable_px": 530,
+        "interior_px": 530,
+        "esri_lulc_2017_pure_px": 155,
+        "esri_lulc_2023_pure_px": 23
+      }
+    },
+    "worldcover_2021_area_ha": {
+      "0": 12065.724326470325,
+      "1": 18176.739247107438,
+      "2": 3178.979439458737,
+      "3": 396.256134308096,
+      "4": 264.99181686648535
+    },
+    "usable_reference_pct_of_district": 30.937466417535333,
+    "usable_reference_pct_of_study_area": 30.937466417535333
+  },
+  "training": {
+    "n_train_rows": 42628,
+    "n_val_rows": 74562,
+    "train_per_class": {
+      "0": 6000,
+      "1": 6000,
+      "2": 6000,
+      "3": 2830,
+      "4": 484
+    },
+    "val_proportional_per_class": {
+      "0": 13605,
+      "1": 14401,
+      "2": 1284,
+      "3": 686,
+      "4": 24
+    },
+    "val_balanced_per_class": {
+      "0": 2000,
+      "1": 2000,
+      "2": 2000,
+      "3": 1235,
+      "4": 46
+    },
+    "block_size_m": 2000,
+    "n_blocks": 224,
+    "n_validation_blocks": 68,
+    "oob_accuracy": 0.9099183635169372,
+    "cv_spatial_oa_mean": 0.8909660553044239,
+    "cv_spatial_oa_std": 0.018025371660152875,
+    "cv_spatial_macro_f1_mean": 0.8091340123590873,
+    "rf_params": {
+      "n_estimators": 300,
+      "max_depth": null,
+      "min_samples_leaf": 3,
+      "max_features": "sqrt",
+      "class_weight": "balanced_subsample",
+      "n_jobs": -1
+    },
+    "features": [
+      "BLUE",
+      "GREEN",
+      "RED",
+      "NIR",
+      "SWIR1",
+      "SWIR2",
+      "NDVI",
+      "NDWI",
+      "NDBI"
+    ],
+    "prior_correction": true,
+    "prior_weights": {
+      "0": 1.5826183352942276,
+      "1": 1.6915029544138793,
+      "2": 0.18676170093562663,
+      "3": 0.17152411464292028,
+      "4": 0.13076200764077345
+    },
+    "prior_alpha": 0.6,
+    "prior_alpha_grid": [
+      {
+        "alpha": 0.0,
+        "cv_weighted_overall_accuracy": 0.9102939899607744,
+        "cv_weighted_macro_f1": 0.720455872632163
+      },
+      {
+        "alpha": 0.1,
+        "cv_weighted_overall_accuracy": 0.9201449151952152,
+        "cv_weighted_macro_f1": 0.7290657200887467
+      },
+      {
+        "alpha": 0.2,
+        "cv_weighted_overall_accuracy": 0.9283086047252442,
+        "cv_weighted_macro_f1": 0.7387776677014739
+      },
+      {
+        "alpha": 0.3,
+        "cv_weighted_overall_accuracy": 0.9343805625251905,
+        "cv_weighted_macro_f1": 0.7432885546587584
+      },
+      {
+        "alpha": 0.4,
+        "cv_weighted_overall_accuracy": 0.9396513937961509,
+        "cv_weighted_macro_f1": 0.7479512940054763
+      },
+      {
+        "alpha": 0.5,
+        "cv_weighted_overall_accuracy": 0.9429907265679822,
+        "cv_weighted_macro_f1": 0.7483278304666408
+      },
+      {
+        "alpha": 0.6,
+        "cv_weighted_overall_accuracy": 0.9455539166476702,
+        "cv_weighted_macro_f1": 0.7503132674222137
+      },
+      {
+        "alpha": 0.7,
+        "cv_weighted_overall_accuracy": 0.9476120594736083,
+        "cv_weighted_macro_f1": 0.745437440613669
+      },
+      {
+        "alpha": 0.8,
+        "cv_weighted_overall_accuracy": 0.9489837860834198,
+        "cv_weighted_macro_f1": 0.7428349646231271
+      },
+      {
+        "alpha": 0.9,
+        "cv_weighted_overall_accuracy": 0.9494054227089477,
+        "cv_weighted_macro_f1": 0.7345672407264139
+      },
+      {
+        "alpha": 1.0,
+        "cv_weighted_overall_accuracy": 0.9487192207161249,
+        "cv_weighted_macro_f1": 0.7231769125970827
+      }
+    ],
+    "pi_real": {
+      "0": 0.44551515491063926,
+      "1": 0.4761667320298056,
+      "2": 0.052574373914505014,
+      "3": 0.022774385119614545,
+      "4": 0.0029693540254355985
+    },
+    "feature_importance": {
+      "NDWI": 0.18916473239148907,
+      "NDVI": 0.1547649565882656,
+      "NDBI": 0.13270520873062874,
+      "SWIR2": 0.11754892922295089,
+      "SWIR1": 0.1126052687604219,
+      "NIR": 0.08628419541822348,
+      "RED": 0.07234544106139829,
+      "BLUE": 0.06831820661278991,
+      "GREEN": 0.06626306121383209
+    },
+    "eligible_reference_pixels": 178490
+  },
+  "classification": {
+    "2016": {
+      "year": 2016,
+      "classified_pixels": 576938,
+      "area_ha": {
+        "0": 21429.279207005427,
+        "1": 20425.7756114471,
+        "2": 9270.875948519631,
+        "3": 596.0534197845568,
+        "4": 225.73504445261733
+      }
+    },
+    "2025": {
+      "year": 2025,
+      "classified_pixels": 576938,
+      "area_ha": {
+        "0": 25142.66069437131,
+        "1": 17991.190236015475,
+        "2": 8038.543470988125,
+        "3": 614.4207653529938,
+        "4": 160.90406448142784
+      }
+    }
+  },
+  "change": {
+    "from_year": 2016,
+    "to_year": 2025,
+    "valid_pixels": 576938,
+    "changed_pixels": 149628,
+    "unchanged_pixels": 427310,
+    "changed_ha": 13472.667768205718,
+    "unchanged_ha": 38475.05146300362,
+    "excluded_pixels_no_data_either_year": 306538,
+    "valid_mask_identical": true,
+    "valid_pixels_year_a": 576938,
+    "valid_pixels_year_b": 576938,
+    "changed_pct": 25.935051562594033,
+    "unchanged_pct": 74.06494843740596
+  },
+  "statistics": {
+    "total_ha": 51947.719231209325,
+    "changed_ha": 13472.667768205716,
+    "unchanged_ha": 38475.051463003605,
+    "changed_pct": 25.935051562594037,
+    "unchanged_pct": 74.06494843740596,
+    "area_start_ha": {
+      "0": 21429.279207005424,
+      "1": 20425.775611447098,
+      "2": 9270.875948519631,
+      "3": 596.0534197845569,
+      "4": 225.73504445261733
+    },
+    "area_end_ha": {
+      "0": 25142.660694371305,
+      "1": 17991.190236015475,
+      "2": 8038.543470988125,
+      "3": 614.420765352994,
+      "4": 160.9040644814278
+    },
+    "net_change_ha": {
+      "0": 3713.381487365881,
+      "1": -2434.585375431623,
+      "2": -1232.3324775315068,
+      "3": 18.36734556843703,
+      "4": -64.83097997118952
+    }
+  },
+  "accuracy": {
+    "proportional_overall_accuracy": 0.9568666666666666,
+    "proportional_kappa": 0.9229353424614964,
+    "proportional_macro_f1": 0.7275755250118714,
+    "by_year": {
+      "2016": {
+        "overall_accuracy": 0.9546333333333333,
+        "kappa": 0.9191319285698326,
+        "macro_f1": 0.7250188862942595
+      },
+      "2025": {
+        "overall_accuracy": 0.9591,
+        "kappa": 0.9267563679697037,
+        "macro_f1": 0.7310610665742996
+      }
+    },
+    "balanced_by_year": {
+      "2016": {
+        "overall_accuracy": 0.8802362312869111,
+        "macro_f1": 0.7262797205425067
+      },
+      "2025": {
+        "overall_accuracy": 0.8647163851119352,
+        "macro_f1": 0.7127293908177741
+      }
+    },
+    "n_validation_proportional": 60000
+  },
+  "urban_growth": {
+    "builtup_start_ha": 21429.279207005427,
+    "builtup_end_ha": 25142.660694371305,
+    "builtup_net_ha": 3713.3814873658775,
+    "builtup_growth_pct": 17.328541251877194,
+    "builtup_share_start_pct": 41.251626681871855,
+    "builtup_share_end_pct": 48.3999318285104,
+    "new_builtup_ha": 6808.188092824816,
+    "lost_builtup_ha": 3094.8066054589353,
+    "stable_builtup_ha": 18334.472601546495,
+    "new_builtup_from_ha": {
+      "Vegetation / Forest": 3659.7969166244657,
+      "Agricultural land": 2957.412344491421,
+      "Water bodies": 44.840532219732765,
+      "Barren land": 146.1382994891951
+    },
+    "lost_builtup_to_ha": {
+      "Vegetation / Forest": 1358.4539478570744,
+      "Agricultural land": 1635.5064896377253,
+      "Water bodies": 43.30947556934729,
+      "Barren land": 57.53669239478917
+    },
+    "rings_from_centroid": [
+      {
+        "from_km": 0,
+        "to_km": 4,
+        "area_ha": 5030.022539300131,
+        "builtup_start_ha": 3345.451686119481,
+        "builtup_end_ha": 3180.315705075701,
+        "new_builtup_ha": 325.22607979157306,
+        "lost_builtup_ha": 490.36206083535325
+      },
+      {
+        "from_km": 4,
+        "to_km": 8,
+        "area_ha": 13888.844041068758,
+        "builtup_start_ha": 7982.914926410955,
+        "builtup_end_ha": 8661.188849748718,
+        "new_builtup_ha": 1620.5533628638095,
+        "lost_builtup_ha": 942.279439526046
+      },
+      {
+        "from_km": 8,
+        "to_km": 12,
+        "area_ha": 21273.44553645005,
+        "builtup_start_ha": 7394.347401392878,
+        "builtup_end_ha": 9184.815936941657,
+        "new_builtup_ha": 3005.663169875815,
+        "lost_builtup_ha": 1215.194634327031
+      },
+      {
+        "from_km": 12,
+        "to_km": null,
+        "area_ha": 11755.407114390406,
+        "builtup_start_ha": 2706.565193082115,
+        "builtup_end_ha": 4116.340202605228,
+        "new_builtup_ha": 1856.745480293618,
+        "lost_builtup_ha": 446.9704707705056
+      }
+    ]
+  }
+}

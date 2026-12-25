@@ -1,0 +1,463 @@
+{
+  "proportional/2016": {
+    "n": 30000,
+    "overall_accuracy": 0.9546333333333333,
+    "kappa": 0.9191319285698326,
+    "macro_f1": 0.7250188862942595,
+    "weighted_f1": 0.9548188105522762,
+    "confusion_matrix": [
+      [
+        13018,
+        321,
+        227,
+        2,
+        37
+      ],
+      [
+        134,
+        14094,
+        169,
+        0,
+        4
+      ],
+      [
+        152,
+        273,
+        858,
+        0,
+        1
+      ],
+      [
+        14,
+        1,
+        1,
+        668,
+        2
+      ],
+      [
+        18,
+        4,
+        1,
+        0,
+        1
+      ]
+    ],
+    "per_class": {
+      "Built-up area": {
+        "precision": 0.9761547690461908,
+        "recall": 0.9568540977581771,
+        "f1": 0.9664080769088007,
+        "support": 13605
+      },
+      "Vegetation / Forest": {
+        "precision": 0.9592322874838358,
+        "recall": 0.9786820359697244,
+        "f1": 0.9688595586718911,
+        "support": 14401
+      },
+      "Agricultural land": {
+        "precision": 0.6831210191082803,
+        "recall": 0.6682242990654206,
+        "f1": 0.6755905511811023,
+        "support": 1284
+      },
+      "Water bodies": {
+        "precision": 0.9970149253731343,
+        "recall": 0.9737609329446064,
+        "f1": 0.9852507374631269,
+        "support": 686
+      },
+      "Barren land": {
+        "precision": 0.022222222222222223,
+        "recall": 0.041666666666666664,
+        "f1": 0.028985507246376812,
+        "support": 24
+      }
+    }
+  },
+  "proportional/2025": {
+    "n": 30000,
+    "overall_accuracy": 0.9591,
+    "kappa": 0.9267563679697037,
+    "macro_f1": 0.7310610665742996,
+    "weighted_f1": 0.9581152321448875,
+    "confusion_matrix": [
+      [
+        13322,
+        100,
+        146,
+        11,
+        26
+      ],
+      [
+        261,
+        14006,
+        133,
+        0,
+        1
+      ],
+      [
+        185,
+        311,
+        787,
+        0,
+        1
+      ],
+      [
+        27,
+        0,
+        2,
+        656,
+        1
+      ],
+      [
+        20,
+        2,
+        0,
+        0,
+        2
+      ]
+    ],
+    "per_class": {
+      "Built-up area": {
+        "precision": 0.9643141512848353,
+        "recall": 0.9791988239617787,
+        "f1": 0.9716994894237783,
+        "support": 13605
+      },
+      "Vegetation / Forest": {
+        "precision": 0.971357236978986,
+        "recall": 0.9725713492118603,
+        "f1": 0.9719639139486468,
+        "support": 14401
+      },
+      "Agricultural land": {
+        "precision": 0.7368913857677902,
+        "recall": 0.6129283489096573,
+        "f1": 0.66921768707483,
+        "support": 1284
+      },
+      "Water bodies": {
+        "precision": 0.9835082458770614,
+        "recall": 0.956268221574344,
+        "f1": 0.9696969696969697,
+        "support": 686
+      },
+      "Barren land": {
+        "precision": 0.06451612903225806,
+        "recall": 0.08333333333333333,
+        "f1": 0.07272727272727272,
+        "support": 24
+      }
+    }
+  },
+  "proportional/all": {
+    "n": 60000,
+    "overall_accuracy": 0.9568666666666666,
+    "kappa": 0.9229353424614964,
+    "macro_f1": 0.7275755250118714,
+    "weighted_f1": 0.9564775309879546,
+    "confusion_matrix": [
+      [
+        26340,
+        421,
+        373,
+        13,
+        63
+      ],
+      [
+        395,
+        28100,
+        302,
+        0,
+        5
+      ],
+      [
+        337,
+        584,
+        1645,
+        0,
+        2
+      ],
+      [
+        41,
+        1,
+        3,
+        1324,
+        3
+      ],
+      [
+        38,
+        6,
+        1,
+        0,
+        3
+      ]
+    ],
+    "per_class": {
+      "Built-up area": {
+        "precision": 0.9701300136274907,
+        "recall": 0.9680264608599779,
+        "f1": 0.9690770957119994,
+        "support": 27210
+      },
+      "Vegetation / Forest": {
+        "precision": 0.9652377026655674,
+        "recall": 0.9756266925907923,
+        "f1": 0.9704043927202404,
+        "support": 28802
+      },
+      "Agricultural land": {
+        "precision": 0.7078313253012049,
+        "recall": 0.6405763239875389,
+        "f1": 0.6725265739983647,
+        "support": 2568
+      },
+      "Water bodies": {
+        "precision": 0.9902767389678384,
+        "recall": 0.9650145772594753,
+        "f1": 0.9774824658545589,
+        "support": 1372
+      },
+      "Barren land": {
+        "precision": 0.039473684210526314,
+        "recall": 0.0625,
+        "f1": 0.04838709677419355,
+        "support": 48
+      }
+    }
+  },
+  "balanced/2016": {
+    "n": 7281,
+    "overall_accuracy": 0.8802362312869111,
+    "kappa": 0.8388096724270571,
+    "macro_f1": 0.7262797205425067,
+    "weighted_f1": 0.8738445546476095,
+    "confusion_matrix": [
+      [
+        1915,
+        46,
+        38,
+        0,
+        1
+      ],
+      [
+        15,
+        1961,
+        24,
+        0,
+        0
+      ],
+      [
+        230,
+        443,
+        1326,
+        0,
+        1
+      ],
+      [
+        21,
+        2,
+        3,
+        1205,
+        4
+      ],
+      [
+        37,
+        6,
+        1,
+        0,
+        2
+      ]
+    ],
+    "per_class": {
+      "Built-up area": {
+        "precision": 0.8633904418394951,
+        "recall": 0.9575,
+        "f1": 0.908013276434329,
+        "support": 2000
+      },
+      "Vegetation / Forest": {
+        "precision": 0.7978030919446705,
+        "recall": 0.9805,
+        "f1": 0.879766711529834,
+        "support": 2000
+      },
+      "Agricultural land": {
+        "precision": 0.9525862068965517,
+        "recall": 0.663,
+        "f1": 0.7818396226415094,
+        "support": 2000
+      },
+      "Water bodies": {
+        "precision": 1.0,
+        "recall": 0.9757085020242915,
+        "f1": 0.9877049180327869,
+        "support": 1235
+      },
+      "Barren land": {
+        "precision": 0.25,
+        "recall": 0.043478260869565216,
+        "f1": 0.07407407407407407,
+        "support": 46
+      }
+    }
+  },
+  "balanced/2025": {
+    "n": 7281,
+    "overall_accuracy": 0.8647163851119352,
+    "kappa": 0.8178381428138435,
+    "macro_f1": 0.7127293908177741,
+    "weighted_f1": 0.856042886126122,
+    "confusion_matrix": [
+      [
+        1961,
+        15,
+        20,
+        1,
+        3
+      ],
+      [
+        41,
+        1934,
+        24,
+        1,
+        0
+      ],
+      [
+        281,
+        500,
+        1218,
+        0,
+        1
+      ],
+      [
+        48,
+        0,
+        5,
+        1181,
+        1
+      ],
+      [
+        40,
+        3,
+        0,
+        1,
+        2
+      ]
+    ],
+    "per_class": {
+      "Built-up area": {
+        "precision": 0.8270771826233657,
+        "recall": 0.9805,
+        "f1": 0.8972775108670785,
+        "support": 2000
+      },
+      "Vegetation / Forest": {
+        "precision": 0.7887438825448614,
+        "recall": 0.967,
+        "f1": 0.8688230008984726,
+        "support": 2000
+      },
+      "Agricultural land": {
+        "precision": 0.9613259668508287,
+        "recall": 0.609,
+        "f1": 0.7456382001836547,
+        "support": 2000
+      },
+      "Water bodies": {
+        "precision": 0.9974662162162162,
+        "recall": 0.9562753036437247,
+        "f1": 0.9764365440264572,
+        "support": 1235
+      },
+      "Barren land": {
+        "precision": 0.2857142857142857,
+        "recall": 0.043478260869565216,
+        "f1": 0.07547169811320754,
+        "support": 46
+      }
+    }
+  },
+  "balanced/all": {
+    "n": 14562,
+    "overall_accuracy": 0.8724763081994231,
+    "kappa": 0.8283263066279931,
+    "macro_f1": 0.7195576881714663,
+    "weighted_f1": 0.8650158888314812,
+    "confusion_matrix": [
+      [
+        3876,
+        61,
+        58,
+        1,
+        4
+      ],
+      [
+        56,
+        3895,
+        48,
+        1,
+        0
+      ],
+      [
+        511,
+        943,
+        2544,
+        0,
+        2
+      ],
+      [
+        69,
+        2,
+        8,
+        2386,
+        5
+      ],
+      [
+        77,
+        9,
+        1,
+        1,
+        4
+      ]
+    ],
+    "per_class": {
+      "Built-up area": {
+        "precision": 0.8446284593593375,
+        "recall": 0.969,
+        "f1": 0.9025497729654209,
+        "support": 4000
+      },
+      "Vegetation / Forest": {
+        "precision": 0.7932790224032586,
+        "recall": 0.97375,
+        "f1": 0.8742985409652076,
+        "support": 4000
+      },
+      "Agricultural land": {
+        "precision": 0.9567506581421588,
+        "recall": 0.636,
+        "f1": 0.7640786904940682,
+        "support": 4000
+      },
+      "Water bodies": {
+        "precision": 0.9987442444537463,
+        "recall": 0.965991902834008,
+        "f1": 0.982095081292447,
+        "support": 2470
+      },
+      "Barren land": {
+        "precision": 0.26666666666666666,
+        "recall": 0.043478260869565216,
+        "f1": 0.07476635514018691,
+        "support": 92
+      }
+    }
+  },
+  "notes": {
+    "reference": "Pixels where ESA WorldCover 2020 v100, WorldCover 2021 v200, Esri LULC 2017 and Esri LULC 2023 all agree (pure 10 m sub-pixels; see reference stage)",
+    "validation": "pixels from spatial blocks never used for training",
+    "caveat": "Reference products are dated 2017-2023 and the images are from the configured years; accuracies are agreement with a consensus of existing products on stable land (newly changed land is not in the reference), not a field-survey accuracy."
+  }
+}

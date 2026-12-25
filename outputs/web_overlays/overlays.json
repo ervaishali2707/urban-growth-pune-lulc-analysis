@@ -1,0 +1,249 @@
+{
+ "lulc_2016": {
+  "file": "lulc_2016.png",
+  "bounds": [
+   [
+    18.384607265385267,
+    73.73076453983553
+   ],
+   [
+    18.622979384174567,
+    74.01986931663713
+   ]
+  ],
+  "label": "LULC 2016",
+  "kind": "lulc"
+ },
+ "lulc_2025": {
+  "file": "lulc_2025.png",
+  "bounds": [
+   [
+    18.384607265385267,
+    73.73076453983553
+   ],
+   [
+    18.622979384174567,
+    74.01986931663713
+   ]
+  ],
+  "label": "LULC 2025",
+  "kind": "lulc"
+ },
+ "binary_change": {
+  "file": "binary_change.png",
+  "bounds": [
+   [
+    18.384607265385267,
+    73.73076453983553
+   ],
+   [
+    18.622979384174567,
+    74.01986931663713
+   ]
+  ],
+  "label": "Changed / unchanged 2016-2025",
+  "kind": "change"
+ },
+ "transition": {
+  "file": "transition.png",
+  "bounds": [
+   [
+    18.384607265385267,
+    73.73076453983553
+   ],
+   [
+    18.622979384174567,
+    74.01986931663713
+   ]
+  ],
+  "label": "Transitions 2016-2025",
+  "kind": "transition"
+ },
+ "_transition_legend": [
+  {
+   "label": "Vegetation -> Built-up",
+   "color": "#d95f02",
+   "area_ha": 3659.8
+  },
+  {
+   "label": "Agriculture -> Built-up",
+   "color": "#7570b3",
+   "area_ha": 2957.41
+  },
+  {
+   "label": "Vegetation -> Agriculture",
+   "color": "#e7298a",
+   "area_ha": 1734.9
+  },
+  {
+   "label": "Built-up -> Agriculture",
+   "color": "#66a61e",
+   "area_ha": 1635.51
+  },
+  {
+   "label": "Agriculture -> Vegetation",
+   "color": "#1b9e77",
+   "area_ha": 1635.06
+  },
+  {
+   "label": "Built-up -> Vegetation",
+   "color": "#a6761d",
+   "area_ha": 1358.45
+  },
+  {
+   "label": "Barren land -> Built-up",
+   "color": "#e6ab02",
+   "area_ha": 146.14
+  },
+  {
+   "label": "Built-up -> Barren land",
+   "color": "#386cb0",
+   "area_ha": 57.54
+  },
+  {
+   "label": "Vegetation -> Barren land",
+   "color": "#fb9a99",
+   "area_ha": 57.18
+  },
+  {
+   "label": "Water -> Built-up",
+   "color": "#00bcd4",
+   "area_ha": 44.84
+  }
+ ],
+ "urban_expansion": {
+  "file": "urban_expansion.png",
+  "bounds": [
+   [
+    18.384607265385267,
+    73.73076453983553
+   ],
+   [
+    18.622979384174567,
+    74.01986931663713
+   ]
+  ],
+  "label": "Urban expansion 2016-2025",
+  "kind": "urban"
+ },
+ "rgb_2016": {
+  "file": "rgb_2016.png",
+  "bounds": [
+   [
+    18.384607265385267,
+    73.73076453983553
+   ],
+   [
+    18.622979384174567,
+    74.01986931663713
+   ]
+  ],
+  "label": "Landsat 8/9 true colour 2016",
+  "kind": "rgb"
+ },
+ "rgb_2025": {
+  "file": "rgb_2025.png",
+  "bounds": [
+   [
+    18.384607265385267,
+    73.73076453983553
+   ],
+   [
+    18.622979384174567,
+    74.01986931663713
+   ]
+  ],
+  "label": "Landsat 8/9 true colour 2025",
+  "kind": "rgb"
+ },
+ "ndvi_2016": {
+  "file": "ndvi_2016.png",
+  "bounds": [
+   [
+    18.384607265385267,
+    73.73076453983553
+   ],
+   [
+    18.622979384174567,
+    74.01986931663713
+   ]
+  ],
+  "label": "NDVI 2016",
+  "kind": "index"
+ },
+ "ndwi_2016": {
+  "file": "ndwi_2016.png",
+  "bounds": [
+   [
+    18.384607265385267,
+    73.73076453983553
+   ],
+   [
+    18.622979384174567,
+    74.01986931663713
+   ]
+  ],
+  "label": "NDWI 2016",
+  "kind": "index"
+ },
+ "ndbi_2016": {
+  "file": "ndbi_2016.png",
+  "bounds": [
+   [
+    18.384607265385267,
+    73.73076453983553
+   ],
+   [
+    18.622979384174567,
+    74.01986931663713
+   ]
+  ],
+  "label": "NDBI 2016",
+  "kind": "index"
+ },
+ "ndvi_2025": {
+  "file": "ndvi_2025.png",
+  "bounds": [
+   [
+    18.384607265385267,
+    73.73076453983553
+   ],
+   [
+    18.622979384174567,
+    74.01986931663713
+   ]
+  ],
+  "label": "NDVI 2025",
+  "kind": "index"
+ },
+ "ndwi_2025": {
+  "file": "ndwi_2025.png",
+  "bounds": [
+   [
+    18.384607265385267,
+    73.73076453983553
+   ],
+   [
+    18.622979384174567,
+    74.01986931663713
+   ]
+  ],
+  "label": "NDWI 2025",
+  "kind": "index"
+ },
+ "ndbi_2025": {
+  "file": "ndbi_2025.png",
+  "bounds": [
+   [
+    18.384607265385267,
+    73.73076453983553
+   ],
+   [
+    18.622979384174567,
+    74.01986931663713
+   ]
+  ],
+  "label": "NDBI 2025",
+  "kind": "index"
+ }
+}

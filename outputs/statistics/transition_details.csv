@@ -1,0 +1,26 @@
+from_id,from_class,to_id,to_class,transition,type,code,pixels,area_ha,pct_of_study_area,pct_of_from_class
+1,Vegetation / Forest,0,Built-up area,Vegetation -> Built-up,changed,10,40646,3659.8,7.0452,17.918
+2,Agricultural land,0,Built-up area,Agriculture -> Built-up,changed,20,32845,2957.41,5.6931,31.9
+1,Vegetation / Forest,2,Agricultural land,Vegetation -> Agriculture,changed,12,19268,1734.9,3.3397,8.494
+0,Built-up area,2,Agricultural land,Built-up -> Agriculture,changed,2,18164,1635.51,3.1484,7.632
+2,Agricultural land,1,Vegetation / Forest,Agriculture -> Vegetation,changed,21,18159,1635.06,3.1475,17.637
+0,Built-up area,1,Vegetation / Forest,Built-up -> Vegetation,changed,1,15087,1358.45,2.615,6.339
+4,Barren land,0,Built-up area,Barren land -> Built-up,changed,40,1623,146.14,0.2813,64.739
+0,Built-up area,4,Barren land,Built-up -> Barren land,changed,4,639,57.54,0.1108,0.268
+1,Vegetation / Forest,4,Barren land,Vegetation -> Barren land,changed,14,635,57.18,0.1101,0.28
+3,Water bodies,0,Built-up area,Water -> Built-up,changed,30,498,44.84,0.0863,7.523
+0,Built-up area,3,Water bodies,Built-up -> Water,changed,3,481,43.31,0.0834,0.202
+4,Barren land,1,Vegetation / Forest,Barren land -> Vegetation,changed,41,461,41.51,0.0799,18.389
+1,Vegetation / Forest,3,Water bodies,Vegetation -> Water,changed,13,334,30.07,0.0579,0.147
+2,Agricultural land,3,Water bodies,Agriculture -> Water,changed,23,216,19.45,0.0374,0.21
+3,Water bodies,2,Agricultural land,Water -> Agriculture,changed,32,193,17.38,0.0335,2.915
+3,Water bodies,1,Vegetation / Forest,Water -> Vegetation,changed,31,137,12.34,0.0237,2.069
+2,Agricultural land,4,Barren land,Agriculture -> Barren land,changed,24,129,11.62,0.0224,0.125
+4,Barren land,2,Agricultural land,Barren land -> Agriculture,changed,42,38,3.42,0.0066,1.516
+4,Barren land,3,Water bodies,Barren land -> Water,changed,43,38,3.42,0.0066,1.516
+3,Water bodies,4,Barren land,Water -> Barren land,changed,34,37,3.33,0.0064,0.559
+0,Built-up area,0,Built-up area,Built-up (unchanged),unchanged,0,203624,18334.47,35.2941,85.558
+1,Vegetation / Forest,1,Vegetation / Forest,Vegetation (unchanged),unchanged,11,165971,14943.83,28.7671,73.162
+2,Agricultural land,2,Agricultural land,Agriculture (unchanged),unchanged,22,51613,4647.34,8.9462,50.128
+3,Water bodies,3,Water bodies,Water (unchanged),unchanged,33,5755,518.17,0.9975,86.933
+4,Barren land,4,Barren land,Barren land (unchanged),unchanged,44,347,31.24,0.0601,13.841

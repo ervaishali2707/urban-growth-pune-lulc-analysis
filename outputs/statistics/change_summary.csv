@@ -1,0 +1,22 @@
+metric,value,unit
+Comparison,2016 vs 2025,
+Total area compared (classified in both years),51947.72,ha
+Total area compared,519.48,km2
+Pixels compared,576938,pixels
+Total changed area,13472.67,ha
+Total unchanged area,38475.05,ha
+Changed area,25.935,% of study area
+Unchanged area,74.065,% of study area
+Changed pixels,149628,pixels
+Unchanged pixels,427310,pixels
+Number of distinct class transitions observed (>0 px),20,
+Top transition #1: Vegetation -> Built-up,3659.8,ha
+Top transition #2: Agriculture -> Built-up,2957.41,ha
+Top transition #3: Vegetation -> Agriculture,1734.9,ha
+Top transition #4: Built-up -> Agriculture,1635.51,ha
+Top transition #5: Agriculture -> Vegetation,1635.06,ha
+Top transition #6: Built-up -> Vegetation,1358.45,ha
+Top transition #7: Barren land -> Built-up,146.14,ha
+Top transition #8: Built-up -> Barren land,57.54,ha
+Top transition #9: Vegetation -> Barren land,57.18,ha
+Top transition #10: Water -> Built-up,44.84,ha
